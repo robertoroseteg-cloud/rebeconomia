@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Los límites de una teoría económica antifascista</title>
+      <description>Rebelión · Economía — https://rebelion.org/los-limites-de-una-teoria-economica-antifascista/</description>
+      <link>https://rebelion.org/los-limites-de-una-teoria-economica-antifascista/</link>
+      <guid isPermaLink="false">c216584954b1d230</guid>
+      <pubDate>Sat, 28 Nov 2026 19:57:17 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/c216584954b1d230.mp3" length="270000" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>El 29N, los juegos del hambre y el capitalismo</title>
+      <description>Rebelión · Economía — https://rebelion.org/el-29n-los-juegos-del-hambre-y-el-capitalismo/</description>
+      <link>https://rebelion.org/el-29n-los-juegos-del-hambre-y-el-capitalismo/</link>
+      <guid isPermaLink="false">1e336586f63cd4ee</guid>
+      <pubDate>Sat, 28 Nov 2026 19:57:01 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/1e336586f63cd4ee.mp3" length="3282192" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Derecha e izquierda: involución acelerada o progreso con dificultades</title>
       <description>Rebelión · Economía — https://rebelion.org/derecha-e-izquierda-involucion-acelerada-o-progreso-con-dificultades/</description>
       <link>https://rebelion.org/derecha-e-izquierda-involucion-acelerada-o-progreso-con-dificultades/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">dc7a35f3d4cd2169</guid>
       <pubDate>Sat, 14 Nov 2026 17:57:51 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/dc7a35f3d4cd2169.mp3" length="4130496" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Por qué no se deben utilizar los índices de Gini o de Palma para medir la desigualdad</title>
-      <description>Rebelión · Economía — https://rebelion.org/por-que-no-se-deben-utilizar-los-indices-de-gini-o-de-palma-para-medir-la-desigualdad/</description>
-      <link>https://rebelion.org/por-que-no-se-deben-utilizar-los-indices-de-gini-o-de-palma-para-medir-la-desigualdad/</link>
-      <guid isPermaLink="false">05a8f27a0faff59a</guid>
-      <pubDate>Fri, 13 Nov 2026 19:38:14 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/05a8f27a0faff59a.mp3" length="7989984" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La «ejecución incoherente» de las sanciones europeas contra Rusia</title>
-      <description>Rebelión · Economía — https://rebelion.org/la-ejecucion-incoherente-de-las-sanciones-europeas-contra-rusia-un-72-del-armamento-ruso-tiene-componentes-occidentales/</description>
-      <link>https://rebelion.org/la-ejecucion-incoherente-de-las-sanciones-europeas-contra-rusia-un-72-del-armamento-ruso-tiene-componentes-occidentales/</link>
-      <guid isPermaLink="false">972a707f274ace9c</guid>
-      <pubDate>Thu, 12 Nov 2026 19:53:46 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/972a707f274ace9c.mp3" length="2208096" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>

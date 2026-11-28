@@ -1,5 +1,23 @@
 [
   {
+    "id": "c216584954b1d230",
+    "titulo": "Los límites de una teoría económica antifascista",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/los-limites-de-una-teoria-economica-antifascista/",
+    "archivo": "c216584954b1d230.mp3",
+    "bytes": 270000,
+    "timestamp": 1795895837
+  },
+  {
+    "id": "1e336586f63cd4ee",
+    "titulo": "El 29N, los juegos del hambre y el capitalismo",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/el-29n-los-juegos-del-hambre-y-el-capitalismo/",
+    "archivo": "1e336586f63cd4ee.mp3",
+    "bytes": 3282192,
+    "timestamp": 1795895821
+  },
+  {
     "id": "0df85d5271721310",
     "titulo": "Derecha e izquierda: involución acelerada o progreso con dificultades",
     "fuente": "Rebelión · Economía",
@@ -160,23 +178,5 @@
     "archivo": "dc7a35f3d4cd2169.mp3",
     "bytes": 4130496,
     "timestamp": 1794679071
-  },
-  {
-    "id": "05a8f27a0faff59a",
-    "titulo": "Por qué no se deben utilizar los índices de Gini o de Palma para medir la desigualdad",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/por-que-no-se-deben-utilizar-los-indices-de-gini-o-de-palma-para-medir-la-desigualdad/",
-    "archivo": "05a8f27a0faff59a.mp3",
-    "bytes": 7989984,
-    "timestamp": 1794598694
-  },
-  {
-    "id": "972a707f274ace9c",
-    "titulo": "La «ejecución incoherente» de las sanciones europeas contra Rusia",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/la-ejecucion-incoherente-de-las-sanciones-europeas-contra-rusia-un-72-del-armamento-ruso-tiene-componentes-occidentales/",
-    "archivo": "972a707f274ace9c.mp3",
-    "bytes": 2208096,
-    "timestamp": 1794513226
   }
 ]
