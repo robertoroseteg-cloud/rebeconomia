@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>El capitalismo de vértigo se acelera</title>
+      <description>Rebelión · Economía — https://rebelion.org/el-capitalismo-de-vertigo-se-acelera/</description>
+      <link>https://rebelion.org/el-capitalismo-de-vertigo-se-acelera/</link>
+      <guid isPermaLink="false">01ab83af811b940b</guid>
+      <pubDate>Tue, 01 Dec 2026 01:53:45 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/01ab83af811b940b.mp3" length="264672" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Multipolaridad sin Europa</title>
+      <description>Rebelión · Economía — https://rebelion.org/multipolaridad-sin-europa/</description>
+      <link>https://rebelion.org/multipolaridad-sin-europa/</link>
+      <guid isPermaLink="false">fe36cfd125156d24</guid>
+      <pubDate>Tue, 01 Dec 2026 01:53:32 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/fe36cfd125156d24.mp3" length="6429312" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Los límites de una teoría económica antifascista</title>
       <description>Rebelión · Economía — https://rebelion.org/los-limites-de-una-teoria-economica-antifascista/</description>
       <link>https://rebelion.org/los-limites-de-una-teoria-economica-antifascista/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">1be5baddf7250cdd</guid>
       <pubDate>Tue, 17 Nov 2026 20:50:19 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/1be5baddf7250cdd.mp3" length="4514544" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Los demócratas ganaron, ¿pero qué demócratas?</title>
-      <description>Rebelión · Economía — https://rebelion.org/los-democratas-ganaron-pero-que-democratas/</description>
-      <link>https://rebelion.org/los-democratas-ganaron-pero-que-democratas/</link>
-      <guid isPermaLink="false">a1e442abc3a0af2f</guid>
-      <pubDate>Mon, 16 Nov 2026 21:59:02 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/a1e442abc3a0af2f.mp3" length="6039072" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La evanescente ilusión de un mundo multipolar, capitalista, pacífico y de cooperación</title>
-      <description>Rebelión · Economía — https://rebelion.org/la-evanescente-ilusion-de-un-mundo-multipolar-capitalista-pacifico-y-de-cooperacion/</description>
-      <link>https://rebelion.org/la-evanescente-ilusion-de-un-mundo-multipolar-capitalista-pacifico-y-de-cooperacion/</link>
-      <guid isPermaLink="false">dc7a35f3d4cd2169</guid>
-      <pubDate>Sat, 14 Nov 2026 17:57:51 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/dc7a35f3d4cd2169.mp3" length="4130496" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
