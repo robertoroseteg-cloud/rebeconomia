@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Sociedad civil se moviliza para voltearlo en las urnas</title>
+      <description>Rebelión · Economía — https://rebelion.org/sociedad-civil-se-moviliza-para-voltearlo-en-las-urnas/</description>
+      <link>https://rebelion.org/sociedad-civil-se-moviliza-para-voltearlo-en-las-urnas/</link>
+      <guid isPermaLink="false">985b8fb8653d91cf</guid>
+      <pubDate>Wed, 02 Dec 2026 10:47:25 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/985b8fb8653d91cf.mp3" length="3520368" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Qué podemos hacer (primera parte)</title>
+      <description>Rebelión · Economía — https://rebelion.org/que-podemos-hacer-primera-parte/</description>
+      <link>https://rebelion.org/que-podemos-hacer-primera-parte/</link>
+      <guid isPermaLink="false">769815e8730ca7cc</guid>
+      <pubDate>Wed, 02 Dec 2026 10:46:30 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/769815e8730ca7cc.mp3" length="7047360" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El capitalismo de vértigo se acelera</title>
       <description>Rebelión · Economía — https://rebelion.org/el-capitalismo-de-vertigo-se-acelera/</description>
       <link>https://rebelion.org/el-capitalismo-de-vertigo-se-acelera/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">fd41c9e80b50a1d0</guid>
       <pubDate>Thu, 19 Nov 2026 20:30:39 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/fd41c9e80b50a1d0.mp3" length="3257712" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>PP y Vox: dos programas y una misma aritmética imposible</title>
-      <description>Rebelión · Economía — https://rebelion.org/pp-y-vox-dos-programas-y-una-misma-aritmetica-imposible/</description>
-      <link>https://rebelion.org/pp-y-vox-dos-programas-y-una-misma-aritmetica-imposible/</link>
-      <guid isPermaLink="false">64bdc96ac2698085</guid>
-      <pubDate>Wed, 18 Nov 2026 20:29:50 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/64bdc96ac2698085.mp3" length="8635680" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Más guerras, menos solidaridad</title>
-      <description>Rebelión · Economía — https://rebelion.org/mas-guerras-menos-solidaridad/</description>
-      <link>https://rebelion.org/mas-guerras-menos-solidaridad/</link>
-      <guid isPermaLink="false">1be5baddf7250cdd</guid>
-      <pubDate>Tue, 17 Nov 2026 20:50:19 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/1be5baddf7250cdd.mp3" length="4514544" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
