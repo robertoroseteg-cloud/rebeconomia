@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Veinte años de Confederación Internacional de Trabajadores</title>
+      <description>Rebelión · Economía — https://rebelion.org/veinte-anos-de-confederacion-internacional-de-trabajadores/</description>
+      <link>https://rebelion.org/veinte-anos-de-confederacion-internacional-de-trabajadores/</link>
+      <guid isPermaLink="false">b520cd7fccad849f</guid>
+      <pubDate>Thu, 03 Dec 2026 15:04:29 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/b520cd7fccad849f.mp3" length="2424672" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Europa, la metamorfosis de la Unión</title>
+      <description>Rebelión · Economía — https://rebelion.org/europa-la-metamorfosis-de-la-union/</description>
+      <link>https://rebelion.org/europa-la-metamorfosis-de-la-union/</link>
+      <guid isPermaLink="false">e6867e7252094452</guid>
+      <pubDate>Thu, 03 Dec 2026 15:02:39 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/e6867e7252094452.mp3" length="4238928" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Sociedad civil se moviliza para voltearlo en las urnas</title>
       <description>Rebelión · Economía — https://rebelion.org/sociedad-civil-se-moviliza-para-voltearlo-en-las-urnas/</description>
       <link>https://rebelion.org/sociedad-civil-se-moviliza-para-voltearlo-en-las-urnas/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">843dc48a8ea9fdc4</guid>
       <pubDate>Fri, 20 Nov 2026 20:04:32 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/843dc48a8ea9fdc4.mp3" length="2497104" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Trump, el negocio de ser presidente en Estados Unidos</title>
-      <description>Rebelión · Economía — https://rebelion.org/trump-el-negocio-de-ser-presidente-en-estados-unidos/</description>
-      <link>https://rebelion.org/trump-el-negocio-de-ser-presidente-en-estados-unidos/</link>
-      <guid isPermaLink="false">65f4e5d4c37a4718</guid>
-      <pubDate>Thu, 19 Nov 2026 20:31:34 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/65f4e5d4c37a4718.mp3" length="1754784" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La mitad del mundo podría salir de la pobreza en doce meses</title>
-      <description>Rebelión · Economía — https://rebelion.org/la-mitad-del-mundo-podria-salir-de-la-pobreza-en-doce-meses/</description>
-      <link>https://rebelion.org/la-mitad-del-mundo-podria-salir-de-la-pobreza-en-doce-meses/</link>
-      <guid isPermaLink="false">fd41c9e80b50a1d0</guid>
-      <pubDate>Thu, 19 Nov 2026 20:30:39 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/fd41c9e80b50a1d0.mp3" length="3257712" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
