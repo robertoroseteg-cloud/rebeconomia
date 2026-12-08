@@ -1,5 +1,23 @@
 [
   {
+    "id": "1952eb5c1155acc4",
+    "titulo": "La economía mileísta en datos, noviembre 2026",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/la-economia-mileista-en-datos-noviembre-2026/",
+    "archivo": "1952eb5c1155acc4.mp3",
+    "bytes": 5772240,
+    "timestamp": 1796695028
+  },
+  {
+    "id": "e5aa09c906d75f7b",
+    "titulo": "Matar: una perspectiva sistémica",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/matar-una-perspectiva-sistemica/",
+    "archivo": "e5aa09c906d75f7b.mp3",
+    "bytes": 5257440,
+    "timestamp": 1796694861
+  },
+  {
     "id": "6556916e25d4478b",
     "titulo": "Marx nunca pidió que se expulsara a los irlandeses",
     "fuente": "Rebelión · Economía",
@@ -160,23 +178,5 @@
     "archivo": "7120f8f3d4661e08.mp3",
     "bytes": 7444512,
     "timestamp": 1795478021
-  },
-  {
-    "id": "60d246a64c98fbbd",
-    "titulo": "Lula al Gobierno, la derecha al poder",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/lula-al-gobierno-la-derecha-al-poder/",
-    "archivo": "60d246a64c98fbbd.mp3",
-    "bytes": 6047856,
-    "timestamp": 1795477811
-  },
-  {
-    "id": "acda57b97e5f9274",
-    "titulo": "Lo que la derecha no te cuenta de la sanidad privada que apoya",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/lo-que-la-derecha-no-te-cuenta-de-la-sanidad-privada-que-apoya/",
-    "archivo": "acda57b97e5f9274.mp3",
-    "bytes": 4811472,
-    "timestamp": 1795288214
   }
 ]

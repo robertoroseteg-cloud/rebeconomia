@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>La economía mileísta en datos, noviembre 2026</title>
+      <description>Rebelión · Economía — https://rebelion.org/la-economia-mileista-en-datos-noviembre-2026/</description>
+      <link>https://rebelion.org/la-economia-mileista-en-datos-noviembre-2026/</link>
+      <guid isPermaLink="false">1952eb5c1155acc4</guid>
+      <pubDate>Tue, 08 Dec 2026 01:57:08 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/1952eb5c1155acc4.mp3" length="5772240" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Matar: una perspectiva sistémica</title>
+      <description>Rebelión · Economía — https://rebelion.org/matar-una-perspectiva-sistemica/</description>
+      <link>https://rebelion.org/matar-una-perspectiva-sistemica/</link>
+      <guid isPermaLink="false">e5aa09c906d75f7b</guid>
+      <pubDate>Tue, 08 Dec 2026 01:54:21 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/e5aa09c906d75f7b.mp3" length="5257440" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Marx nunca pidió que se expulsara a los irlandeses</title>
       <description>Rebelión · Economía — https://rebelion.org/marx-nunca-pidio-que-se-expulsara-a-los-irlandeses/</description>
       <link>https://rebelion.org/marx-nunca-pidio-que-se-expulsara-a-los-irlandeses/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">7120f8f3d4661e08</guid>
       <pubDate>Mon, 23 Nov 2026 23:53:41 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/7120f8f3d4661e08.mp3" length="7444512" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Lula al Gobierno, la derecha al poder</title>
-      <description>Rebelión · Economía — https://rebelion.org/lula-al-gobierno-la-derecha-al-poder/</description>
-      <link>https://rebelion.org/lula-al-gobierno-la-derecha-al-poder/</link>
-      <guid isPermaLink="false">60d246a64c98fbbd</guid>
-      <pubDate>Mon, 23 Nov 2026 23:50:11 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/60d246a64c98fbbd.mp3" length="6047856" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Lo que la derecha no te cuenta de la sanidad privada que apoya</title>
-      <description>Rebelión · Economía — https://rebelion.org/lo-que-la-derecha-no-te-cuenta-de-la-sanidad-privada-que-apoya/</description>
-      <link>https://rebelion.org/lo-que-la-derecha-no-te-cuenta-de-la-sanidad-privada-que-apoya/</link>
-      <guid isPermaLink="false">acda57b97e5f9274</guid>
-      <pubDate>Sat, 21 Nov 2026 19:10:14 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/acda57b97e5f9274.mp3" length="4811472" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
