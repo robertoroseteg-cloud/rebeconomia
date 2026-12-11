@@ -1,5 +1,32 @@
 [
   {
+    "id": "7e548ab667e6e09e",
+    "titulo": "¿Cómo haremos que la gente trabaje en el socialismo?",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/como-haremos-que-la-gente-trabaje-en-el-socialismo/",
+    "archivo": "7e548ab667e6e09e.mp3",
+    "bytes": 8942544,
+    "timestamp": 1796968354
+  },
+  {
+    "id": "cb05303610046126",
+    "titulo": "Bruselas pone en marcha «el gran reajuste»",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/bruselas-pone-en-marcha-el-gran-reajuste/",
+    "archivo": "cb05303610046126.mp3",
+    "bytes": 6951744,
+    "timestamp": 1796968213
+  },
+  {
+    "id": "521b23f1028e4653",
+    "titulo": "El campo de batalla de la relación: capital, ceguera e intervalo",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/el-campo-de-batalla-de-la-relacion-capital-ceguera-e-intervalo/",
+    "archivo": "521b23f1028e4653.mp3",
+    "bytes": 3936960,
+    "timestamp": 1796968101
+  },
+  {
     "id": "adafb327cf4a9a5c",
     "titulo": "Los viejos y los nuevos dueños de las riquezas africanas",
     "fuente": "Rebelión · Economía",
@@ -151,32 +178,5 @@
     "archivo": "6a79e1bd217f0de8.mp3",
     "bytes": 298656,
     "timestamp": 1795813720
-  },
-  {
-    "id": "015cf8347e2661e4",
-    "titulo": "La crisis ucraniana no tiene parangón",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/la-crisis-ucraniana-no-tiene-parangon/",
-    "archivo": "015cf8347e2661e4.mp3",
-    "bytes": 1398384,
-    "timestamp": 1795813707
-  },
-  {
-    "id": "1ab60b60e83b2366",
-    "titulo": "A sangre fría, noviembre de 2026",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/a-sangre-fria-noviembre-de-2026/",
-    "archivo": "1ab60b60e83b2366.mp3",
-    "bytes": 8317584,
-    "timestamp": 1795728583
-  },
-  {
-    "id": "d8b7dc4ed0aa9286",
-    "titulo": "Engels: el millonario que utilizó su fortuna para combatir el sistema que lo había enriquecido",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/engels-el-millonario-que-utilizo-su-fortuna-para-combatir-el-sistema-que-lo-habia-enriquecido/",
-    "archivo": "d8b7dc4ed0aa9286.mp3",
-    "bytes": 4603824,
-    "timestamp": 1795728410
   }
 ]
