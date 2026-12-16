@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Rusia en América Latina: lo que resiste bajo sanciones</title>
+      <description>Rebelión · Economía — https://rebelion.org/rusia-en-america-latina-lo-que-resiste-bajo-sanciones/</description>
+      <link>https://rebelion.org/rusia-en-america-latina-lo-que-resiste-bajo-sanciones/</link>
+      <guid isPermaLink="false">1820f939099c6e5a</guid>
+      <pubDate>Wed, 16 Dec 2026 21:15:58 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/1820f939099c6e5a.mp3" length="15732432" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Los efectos de la inteligencia artificial en el trabajo</title>
+      <description>Rebelión · Economía — https://rebelion.org/los-efectos-de-la-inteligencia-artificial-en-el-trabajo/</description>
+      <link>https://rebelion.org/los-efectos-de-la-inteligencia-artificial-en-el-trabajo/</link>
+      <guid isPermaLink="false">d1699f37a26b461b</guid>
+      <pubDate>Wed, 16 Dec 2026 21:09:00 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/d1699f37a26b461b.mp3" length="21071088" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>De los fenicios a Amazon: Marx, historia y socialismo</title>
       <description>Rebelión · Economía — https://rebelion.org/de-los-fenicios-a-amazon-marx-historia-y-socialismo/</description>
       <link>https://rebelion.org/de-los-fenicios-a-amazon-marx-historia-y-socialismo/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">985b8fb8653d91cf</guid>
       <pubDate>Wed, 02 Dec 2026 10:47:25 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/985b8fb8653d91cf.mp3" length="3520368" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Qué podemos hacer (primera parte)</title>
-      <description>Rebelión · Economía — https://rebelion.org/que-podemos-hacer-primera-parte/</description>
-      <link>https://rebelion.org/que-podemos-hacer-primera-parte/</link>
-      <guid isPermaLink="false">769815e8730ca7cc</guid>
-      <pubDate>Wed, 02 Dec 2026 10:46:30 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/769815e8730ca7cc.mp3" length="7047360" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>El capitalismo de vértigo se acelera</title>
-      <description>Rebelión · Economía — https://rebelion.org/el-capitalismo-de-vertigo-se-acelera/</description>
-      <link>https://rebelion.org/el-capitalismo-de-vertigo-se-acelera/</link>
-      <guid isPermaLink="false">01ab83af811b940b</guid>
-      <pubDate>Tue, 01 Dec 2026 01:53:45 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/01ab83af811b940b.mp3" length="264672" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
