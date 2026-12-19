@@ -1,5 +1,23 @@
 [
   {
+    "id": "5b1765eedbba54e6",
+    "titulo": "La patata capitalista, el trabajo financiero y la unidad de la clase obrera",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/la-patata-capitalista-el-trabajo-financiero-y-la-unidad-de-la-clase-obrera/",
+    "archivo": "5b1765eedbba54e6.mp3",
+    "bytes": 2265120,
+    "timestamp": 1797699583
+  },
+  {
+    "id": "0254ec9e01855f93",
+    "titulo": "¿Cerrando la brecha Norte-Sur?",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/cerrando-la-brecha-norte-sur/",
+    "archivo": "0254ec9e01855f93.mp3",
+    "bytes": 4429440,
+    "timestamp": 1797699497
+  },
+  {
     "id": "7b02bc31c835a165",
     "titulo": "Por una inteligencia artificial al servicio de los bienes comunes: socializar los grandes medios de producción y el crédito",
     "fuente": "Rebelión · Economía",
@@ -160,23 +178,5 @@
     "archivo": "e5aa09c906d75f7b.mp3",
     "bytes": 5257440,
     "timestamp": 1796694861
-  },
-  {
-    "id": "6556916e25d4478b",
-    "titulo": "Marx nunca pidió que se expulsara a los irlandeses",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/marx-nunca-pidio-que-se-expulsara-a-los-irlandeses/",
-    "archivo": "6556916e25d4478b.mp3",
-    "bytes": 4072608,
-    "timestamp": 1796502154
-  },
-  {
-    "id": "ba511c980046282e",
-    "titulo": "En 1953 las grandes potencias condonaron la deuda alemana y financiaron su renacimiento económico: ¿por qué un privilegio así?",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/en-1953-las-grandes-potencias-condonaron-la-deuda-alemana-y-financiaron-su-renacimiento-economico-por-que-un-privilegio-asi/",
-    "archivo": "ba511c980046282e.mp3",
-    "bytes": 431424,
-    "timestamp": 1796417048
   }
 ]
