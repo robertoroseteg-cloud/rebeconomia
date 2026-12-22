@@ -1,5 +1,23 @@
 [
   {
+    "id": "3a9855bb8af1097b",
+    "titulo": "Ni gerencialismo ni burocracia: Rescatar el carácter emancipador del cooperativismo",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/ni-gerencialismo-ni-burocracia-rescatar-el-caracter-emancipador-del-cooperativismo/",
+    "archivo": "3a9855bb8af1097b.mp3",
+    "bytes": 1332576,
+    "timestamp": 1797966998
+  },
+  {
+    "id": "83c6a298ea2c88fd",
+    "titulo": "Karl Marx y el reloj",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/karl-marx-y-el-reloj/",
+    "archivo": "83c6a298ea2c88fd.mp3",
+    "bytes": 4007232,
+    "timestamp": 1797966914
+  },
+  {
     "id": "41c43a92228b4239",
     "titulo": "J. A. Kast y la debacle neoliberal chilena",
     "fuente": "Rebelión · Economía",
@@ -160,23 +178,5 @@
     "archivo": "521b23f1028e4653.mp3",
     "bytes": 3936960,
     "timestamp": 1796968101
-  },
-  {
-    "id": "adafb327cf4a9a5c",
-    "titulo": "Los viejos y los nuevos dueños de las riquezas africanas",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/los-viejos-y-los-nuevos-duenos-de-las-riquezas-africanas/",
-    "archivo": "adafb327cf4a9a5c.mp3",
-    "bytes": 7034688,
-    "timestamp": 1796871373
-  },
-  {
-    "id": "8cc5536fca68bce8",
-    "titulo": "Warren Buffett: El falso evangelio y el benefactor multimillonario",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/warren-buffett-el-falso-evangelio-y-el-benefactor-multimillonario/",
-    "archivo": "8cc5536fca68bce8.mp3",
-    "bytes": 7348608,
-    "timestamp": 1796772779
   }
 ]
