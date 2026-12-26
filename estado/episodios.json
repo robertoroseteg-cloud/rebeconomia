@@ -1,5 +1,23 @@
 [
   {
+    "id": "2d7a290b5411bcd1",
+    "titulo": "El costo del éxito cuando se copian las marcas chinas",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/el-costo-del-exito-cuando-se-copian-las-marcas-chinas/",
+    "archivo": "2d7a290b5411bcd1.mp3",
+    "bytes": 2175408,
+    "timestamp": 1798306796
+  },
+  {
+    "id": "7dfad336b8f6e944",
+    "titulo": "El origen del capital financiero: un ejercicio de método dialéctico",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/el-origen-del-capital-financiero-un-ejercicio-de-metodo-dialectico/",
+    "archivo": "7dfad336b8f6e944.mp3",
+    "bytes": 3231792,
+    "timestamp": 1798306755
+  },
+  {
     "id": "c2bac38891e7b7c2",
     "titulo": "La economía socialista de mercado",
     "fuente": "Rebelión · Economía",
@@ -160,23 +178,5 @@
     "archivo": "2b3baea4d7c39d2b.mp3",
     "bytes": 6281280,
     "timestamp": 1797328848
-  },
-  {
-    "id": "bb2cedde826c7673",
-    "titulo": "¿Qué no es el capitalismo?",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/que-no-es-el-capitalismo/",
-    "archivo": "bb2cedde826c7673.mp3",
-    "bytes": 556272,
-    "timestamp": 1797135490
-  },
-  {
-    "id": "53893b88f9dd8d4d",
-    "titulo": "Brasil: el ajuste fiscal y los dueños de la deuda",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/brasil-el-ajuste-fiscal-y-los-duenos-de-la-deuda/",
-    "archivo": "53893b88f9dd8d4d.mp3",
-    "bytes": 4929552,
-    "timestamp": 1797054539
   }
 ]
