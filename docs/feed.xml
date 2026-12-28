@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>¿Cómo hizo China?</title>
+      <description>Rebelión · Economía — https://rebelion.org/como-hizo-china/</description>
+      <link>https://rebelion.org/como-hizo-china/</link>
+      <guid isPermaLink="false">1740bc7bd2a87e08</guid>
+      <pubDate>Mon, 28 Dec 2026 22:23:00 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/1740bc7bd2a87e08.mp3" length="5953680" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Cómo Washington enseña al mundo a vivir sin Washington</title>
+      <description>Rebelión · Economía — https://rebelion.org/como-washington-ensena-al-mundo-a-vivir-sin-washington/</description>
+      <link>https://rebelion.org/como-washington-ensena-al-mundo-a-vivir-sin-washington/</link>
+      <guid isPermaLink="false">b357c8dfd57718f2</guid>
+      <pubDate>Mon, 28 Dec 2026 22:21:24 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/b357c8dfd57718f2.mp3" length="3870000" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El costo del éxito cuando se copian las marcas chinas</title>
       <description>Rebelión · Economía — https://rebelion.org/el-costo-del-exito-cuando-se-copian-las-marcas-chinas/</description>
       <link>https://rebelion.org/el-costo-del-exito-cuando-se-copian-las-marcas-chinas/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">9ff6d44f17fe9e16</guid>
       <pubDate>Tue, 15 Dec 2026 10:02:41 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/9ff6d44f17fe9e16.mp3" length="1911744" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La doble estafa de Milei con el Banco Central</title>
-      <description>Rebelión · Economía — https://rebelion.org/la-doble-estafa-de-milei-con-el-banco-central/</description>
-      <link>https://rebelion.org/la-doble-estafa-de-milei-con-el-banco-central/</link>
-      <guid isPermaLink="false">ce2490c9405a0f43</guid>
-      <pubDate>Tue, 15 Dec 2026 10:01:55 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/ce2490c9405a0f43.mp3" length="4208112" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La diplomacia, la familia y los negocios del poder</title>
-      <description>Rebelión · Economía — https://rebelion.org/la-diplomacia-la-familia-y-los-negocios-del-poder/</description>
-      <link>https://rebelion.org/la-diplomacia-la-familia-y-los-negocios-del-poder/</link>
-      <guid isPermaLink="false">2b3baea4d7c39d2b</guid>
-      <pubDate>Tue, 15 Dec 2026 10:00:48 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/2b3baea4d7c39d2b.mp3" length="6281280" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
