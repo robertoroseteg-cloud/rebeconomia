@@ -8,6 +8,30 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>¿Cómo medimos el progreso social?</title>
+      <description>Rebelión · Economía — https://rebelion.org/como-medimos-el-progreso-social/</description>
+      <link>https://rebelion.org/como-medimos-el-progreso-social/</link>
+      <guid isPermaLink="false">18e8a7b9c6cfc800</guid>
+      <pubDate>Thu, 31 Dec 2026 19:51:37 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/18e8a7b9c6cfc800.mp3" length="2905776" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Cómo se fabrica el relato de la supuesta «insostebilidad» de las pensiones públicas</title>
+      <description>Rebelión · Economía — https://rebelion.org/como-se-fabrica-el-relato-de-la-supuesta-insostebilidad-de-las-pensiones-publicas/</description>
+      <link>https://rebelion.org/como-se-fabrica-el-relato-de-la-supuesta-insostebilidad-de-las-pensiones-publicas/</link>
+      <guid isPermaLink="false">57e6b72312c7eff1</guid>
+      <pubDate>Thu, 31 Dec 2026 19:49:59 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/57e6b72312c7eff1.mp3" length="4036896" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Cómo va la guerra económica entre Estados Unidos y China</title>
+      <description>Rebelión · Economía — https://rebelion.org/como-va-la-guerra-economica-entre-estados-unidos-y-china/</description>
+      <link>https://rebelion.org/como-va-la-guerra-economica-entre-estados-unidos-y-china/</link>
+      <guid isPermaLink="false">93c1536f9254a4b1</guid>
+      <pubDate>Thu, 31 Dec 2026 19:48:29 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/93c1536f9254a4b1.mp3" length="4610880" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>¿Cómo hizo China?</title>
       <description>Rebelión · Economía — https://rebelion.org/como-hizo-china/</description>
       <link>https://rebelion.org/como-hizo-china/</link>
@@ -142,30 +166,6 @@
       <guid isPermaLink="false">790a5a37ab985af4</guid>
       <pubDate>Thu, 17 Dec 2026 17:54:17 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/790a5a37ab985af4.mp3" length="1377936" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Rusia en América Latina: lo que resiste bajo sanciones</title>
-      <description>Rebelión · Economía — https://rebelion.org/rusia-en-america-latina-lo-que-resiste-bajo-sanciones/</description>
-      <link>https://rebelion.org/rusia-en-america-latina-lo-que-resiste-bajo-sanciones/</link>
-      <guid isPermaLink="false">1820f939099c6e5a</guid>
-      <pubDate>Wed, 16 Dec 2026 21:15:58 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/1820f939099c6e5a.mp3" length="15732432" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Los efectos de la inteligencia artificial en el trabajo</title>
-      <description>Rebelión · Economía — https://rebelion.org/los-efectos-de-la-inteligencia-artificial-en-el-trabajo/</description>
-      <link>https://rebelion.org/los-efectos-de-la-inteligencia-artificial-en-el-trabajo/</link>
-      <guid isPermaLink="false">d1699f37a26b461b</guid>
-      <pubDate>Wed, 16 Dec 2026 21:09:00 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/d1699f37a26b461b.mp3" length="21071088" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>De los fenicios a Amazon: Marx, historia y socialismo</title>
-      <description>Rebelión · Economía — https://rebelion.org/de-los-fenicios-a-amazon-marx-historia-y-socialismo/</description>
-      <link>https://rebelion.org/de-los-fenicios-a-amazon-marx-historia-y-socialismo/</link>
-      <guid isPermaLink="false">9ff6d44f17fe9e16</guid>
-      <pubDate>Tue, 15 Dec 2026 10:02:41 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/9ff6d44f17fe9e16.mp3" length="1911744" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
