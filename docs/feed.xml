@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>A sangre fría, diciembre de 2026</title>
+      <description>Rebelión · Economía — https://rebelion.org/a-sangre-fria-diciembre-de-2026/</description>
+      <link>https://rebelion.org/a-sangre-fria-diciembre-de-2026/</link>
+      <guid isPermaLink="false">4f86d5fe41f423fa</guid>
+      <pubDate>Sat, 02 Jan 2027 18:31:18 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/4f86d5fe41f423fa.mp3" length="25421904" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Cuba: del embargo a la conquista de sus recursos</title>
+      <description>Rebelión · Economía — https://rebelion.org/cuba-del-embargo-a-la-conquista-de-sus-recursos/</description>
+      <link>https://rebelion.org/cuba-del-embargo-a-la-conquista-de-sus-recursos/</link>
+      <guid isPermaLink="false">87bdd4ae385c4486</guid>
+      <pubDate>Sat, 02 Jan 2027 18:17:30 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/87bdd4ae385c4486.mp3" length="2694960" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>«Es inadmisible el ataque militar de Estados Unidos contra Cuba»</title>
       <description>Rebelión · Economía — https://rebelion.org/es-inadmisible-el-ataque-militar-de-estados-unidos-contra-cuba/</description>
       <link>https://rebelion.org/es-inadmisible-el-ataque-militar-de-estados-unidos-contra-cuba/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">7b02bc31c835a165</guid>
       <pubDate>Fri, 18 Dec 2026 17:43:10 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/7b02bc31c835a165.mp3" length="604512" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Mes de pasión de las tecnológicas</title>
-      <description>Rebelión · Economía — https://rebelion.org/mes-de-pasion-de-las-tecnologicas/</description>
-      <link>https://rebelion.org/mes-de-pasion-de-las-tecnologicas/</link>
-      <guid isPermaLink="false">acbfa591107f133d</guid>
-      <pubDate>Fri, 18 Dec 2026 17:42:49 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/acbfa591107f133d.mp3" length="3772224" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>60.000 ricos poseen tres veces más que la mitad de la humanidad</title>
-      <description>Rebelión · Economía — https://rebelion.org/60-000-ricos-poseen-tres-veces-mas-que-la-mitad-de-la-humanidad/</description>
-      <link>https://rebelion.org/60-000-ricos-poseen-tres-veces-mas-que-la-mitad-de-la-humanidad/</link>
-      <guid isPermaLink="false">47a7477631ac3d42</guid>
-      <pubDate>Thu, 17 Dec 2026 17:56:12 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebeconomia/episodios/47a7477631ac3d42.mp3" length="2196288" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>

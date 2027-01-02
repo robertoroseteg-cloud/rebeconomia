@@ -1,5 +1,23 @@
 [
   {
+    "id": "4f86d5fe41f423fa",
+    "titulo": "A sangre fría, diciembre de 2026",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/a-sangre-fria-diciembre-de-2026/",
+    "archivo": "4f86d5fe41f423fa.mp3",
+    "bytes": 25421904,
+    "timestamp": 1798914678
+  },
+  {
+    "id": "87bdd4ae385c4486",
+    "titulo": "Cuba: del embargo a la conquista de sus recursos",
+    "fuente": "Rebelión · Economía",
+    "enlace": "https://rebelion.org/cuba-del-embargo-a-la-conquista-de-sus-recursos/",
+    "archivo": "87bdd4ae385c4486.mp3",
+    "bytes": 2694960,
+    "timestamp": 1798913850
+  },
+  {
     "id": "c81a0cab5f2f1127",
     "titulo": "«Es inadmisible el ataque militar de Estados Unidos contra Cuba»",
     "fuente": "Rebelión · Economía",
@@ -160,23 +178,5 @@
     "archivo": "7b02bc31c835a165.mp3",
     "bytes": 604512,
     "timestamp": 1797615790
-  },
-  {
-    "id": "acbfa591107f133d",
-    "titulo": "Mes de pasión de las tecnológicas",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/mes-de-pasion-de-las-tecnologicas/",
-    "archivo": "acbfa591107f133d.mp3",
-    "bytes": 3772224,
-    "timestamp": 1797615769
-  },
-  {
-    "id": "47a7477631ac3d42",
-    "titulo": "60.000 ricos poseen tres veces más que la mitad de la humanidad",
-    "fuente": "Rebelión · Economía",
-    "enlace": "https://rebelion.org/60-000-ricos-poseen-tres-veces-mas-que-la-mitad-de-la-humanidad/",
-    "archivo": "47a7477631ac3d42.mp3",
-    "bytes": 2196288,
-    "timestamp": 1797530172
   }
 ]
